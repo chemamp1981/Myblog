@@ -1,5 +1,5 @@
 
-/* ESTILOS COMUNES POR VARIABLES */
+/* GÄNGIGE STILE */
 
 :root {
     --light-primary-color:  #0e8af0;
@@ -25,7 +25,7 @@ body.dark-theme{
 }
 
 
-/* GENERAL */
+/* ALLGEMEIN */
 
 *{
     padding: 0;
@@ -74,7 +74,7 @@ nav{
     gap: 50px;
 }
 
-.btn-cambiar-tema {
+.btn-change-theme {
     background-color: transparent;
     border: none;
 }
@@ -83,7 +83,7 @@ nav{
     display: flex;
     flex-direction: column;
     gap: 30px;
-    min-height: 100vh;
+    /* min-height: 100vh; */
     max-width: 70%;
     margin: 0 auto;
 }
@@ -96,23 +96,23 @@ section::before{
     visibility: hidden;
 }
 
-.titulos {
+.titel {
     color: var(--color-h2);
     text-align: center;
     font-size: 32px;
 }
 
-/* PRESENTACIÓN */
+/* VORLEGEN */
 
-.presentacion-container {
+.vorlegen-container {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 30px;
+    gap: 20px;
 
 }
 
-.img-circular {
+.img-kreis {
     width: 200px;
     height: auto;
     border-radius: 100%;
@@ -120,35 +120,58 @@ section::before{
     object-position: center;
 }
 
-.presentacion-container p {
+.vorlegen-item {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-around;
+    gap: 10px;
+    padding: 15px;
+    border-radius: 10px;
+    background: linear-gradient(to top, rgb(159, 215, 246), transparent);
+    width: 100%;
+    height: 75%;
+}
+
+.vorlegen-text h3 {
+    font-weight: 500;
+    padding-bottom: 15px;
+  
+}
+
+.vorlegen-text p {
     max-width: 600px;
     text-align: justify;
 }
 
-.iconos {
+.vorlegen-text small {
+    font-style: italic;
+    color: #0e8af0;
+}
+
+.icons {
     display: flex;
     gap: 50px;
     justify-content: center;
 }
 
-.icono {
+.icon {
     width: 40px;
     height: auto;
     transition: all .3s ease;
 }
 
-.icono:hover {
+.icon:hover {
     transform: translateY(-5px) scale(1.05);
 }
 
-/* PROYECTOS */
+/* PROJEKTEN */
 
 .grid-2 {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     width: 100%;
     margin: 0 auto;
-    gap: 40px;
+    gap: 30px;
 }
 
 @media (max-width:1024px) {
@@ -158,7 +181,7 @@ section::before{
     }
 }
 
-.proyectos-container {
+.projekt-container {
     display: flex;
     align-items: flex-end;
     width: 100%;
@@ -172,15 +195,15 @@ section::before{
     transition: all .3s ease;
 }
 
-.proyectos-container:hover {
+.projekt-container:hover {
     transform: scale(1.05);
     box-shadow: 1px 7px 10px 2px  #000;
 }
 
-.descripcion {
+.profil {
     display: flex;
     flex-direction: column;
-    justify-content: end;
+    justify-content: justify;
     gap: 10px;
     padding: 30px;
     border-radius: 10px;
@@ -189,54 +212,57 @@ section::before{
     height: 70%;
 }
 
-.vista1{
+.bild1{
     background-image: url(../assets/proyectos/presentacionWeb.webp);
 }
 
-.vista2 {
+.bild2 {
     background-image: url(../assets/proyectos/programadorWeb.webp);
 }
 
-.vista3 {
+.bild3 {
     background-image: url(../assets/proyectos/php-2025.webp);
 }
 
-.vista4 {
+.bild4 {
     background-image: url(../assets/proyectos/Bootstrap-5.webp);
 }
 
-.descripcion h3 {
+.profil h3 {
     font-weight: 500;
 }
 
-.descripcion p {
+.profil p {
     font-weight: 300;
 }
 
-.descripcion small {
+.profil small {
     font-style: italic;
     color: greenyellow;
 }
 
-/* CONTACTO */
-.contacto-container{
+/* KONTAKT */
+.kontakt-container{
     width: 100%;
     max-width: 600px;
     margin: 30px auto;
     border: 2px solid purple;
     border-radius: 10px;
-    padding: 10px;
+    background: linear-gradient(to top, rgb(159, 215, 246), transparent);
+    width: 100%;
+    height: 70%;
 }
 .label-container {
     display: flex;
-    flex-direction: row;
-    justify-content: space-between;
+    flex-direction: column;
+    text-align: center;
+    justify-content: justify;
     margin: 50px auto;
 }
 
-/* ICONO ARRIBA */
+/* ICON OBEN */
 
-.icono-top {
+.icon-top {
     position: fixed;
     bottom: 100px;
     right: 20px;
@@ -245,6 +271,17 @@ section::before{
     transition: all .3s ease;
 }
 
-.icono-top:hover {
+.icon-top:hover {
     transform: translateY(-5px);
+}
+
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background-color: var(--background-color);
 }

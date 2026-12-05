@@ -1,13 +1,13 @@
-const contactoContainer = document.getElementById('contacto-container');
+const kontaktContainer = document.getElementById('kontakt-container');
 
 fetch('./assets/data/datos.json')
     .then(response => response.json())
     .then(data => {
-        data.contacto.map((item) => {
-            contactoContainer.innerHTML +=
+        data.kontakt.map((item) => {
+            kontaktContainer.innerHTML +=
                 `<div class="label-container">
-                    <label>${item.etiqueta}</label>
-                    <p>${item.descripcion}</p>
+                    <label>${item.label}</label>
+                    <p>${item.profil}</p>
                 </div>
                 `
         })

@@ -1,20 +1,20 @@
-const proyectoContainer = document.getElementById('grid-2');
+const projektContainer = document.getElementById('grid-2');
 
 fetch('./assets/data/datos.json')
     .then(response => response.json())
     .then(data => {
-        data.proyectos.map((item) => {
-            proyectoContainer.innerHTML +=
+        data.projekte.map((item) => {
+            projektContainer.innerHTML +=
 
-                `<div class="proyectos-container ${item.imagen}">
-                  <a href="${item.linkGithub}" target="_blank"><div class="descripcion">
-                        <h3>${item.nombre}</h3>
-                        <p>${item.descripcion}</p>
-                        <small>${item.tecnologias}</small>
-                    </div></a>
-                   
-                </div>
-                `
+                `<a href="${item.linkGithub}" target="_blank">
+                    <div class="projekt-container ${item.bild}">
+                        <div class="profil">
+                            <h3>${item.name}</h3>
+                            <p>${item.profil}</p>
+                            <small>${item.technologien}</small>
+                        </div>
+                  </div>
+                </a>`
         })
     })
 

@@ -1,74 +1,82 @@
 {
     "navItems": [
         {
-            "title": "Presentación",
-            "url": "#presentacion"
+            "title": "Vorlegen",
+            "url": "#vorlegen"
         },
         {
-            "title": "Proyectos",
-            "url": "#proyectos"
+            "title": "Projekte",
+            "url": "#projekte"
         },
         {
-            "title": "Contacto",
-            "url": "#contacto"
+            "title": "Kontakt",
+            "url": "#kontakt"
         }
     ],
-    "presentacion": [
+    "vorlegen": [
         {
-            "nombre": "José María Martínez",
-            "trabajo": "Trabajo como operario de almacén para una empresa Multinacional NNZ AG.",
-            "descripcion": "Trabajo en una empresa de Logística como operario de almacén. He obtenido el curso superior de programación de páginas web a través de la academia de Master.D. Aquí he aprendido tecnologías como HTML, CSS, JAVASCRIPT, SQL, PHP. Mis próximos objetivos es poder trabajar en una empresa en desarrollo web y ampliar mis conocimientos, realizar un curso de inglés y mejorar mi alemán. En mi tiempo libre me gusta pasarlo con mi familia, practicar crossfit y senderismo.",
+            "name": "José María Martínez",
+            "job": "Mitarbeiter Elektronikfertigung.",
+            "profil": "Seit Juli 2026 arbeite ich als Temporärmitarbeiter bei Endress+Hauser und schätze die Zusammenarbeit im Team sehr. Meine Aufgaben erledige ich stets zuverlässig, verantwortungsbewusst sowie sauber und strukturiert. Da ich mich gerne weiterentwickle, bin ich sehr offen für neue Schulungen und Weiterbildungen. Um mein Deutsch kontinuierlich zu verbessern, besuche ich zudem in meiner Freizeit regelmässig einen Sprachkurs.",
             "linkedin": "https://www.linkedin.com/in/josé-maría-martínez-parra-24332ba4",
             "github": "https://www.github.com",
-            "cvLink": "assets/Curriculum_Vitae_Jose_Maria_Martinez _2024.pdf"
+            "lebenslaufLink": "assets/Pdf/Lebenslauf_Martinez_Jose_2027.pdf",
+            "diplom": "assets/Pdf/diplom_telekomunication.pdf",
+            "weiterbildung": "assets/Pdf/DIPLOMA_WEB.pdf",
+            "certifikat_01": "assets/Pdf/sprachekurs.pdf",
+            "certifikat_02": "assets/Pdf/CIS_IPC-A-610H_DE_Certificate of Completion IPC-A-610H Certification.pdf"
         }
     ],
-    "proyectos": [
+    "projekte": [
         {
-            "nombre": "BLOG",
-            "descripcion": "Creación de un Blog para visualizar mi perfil, proyectos y contacto.",
-            "tecnologias": "HTML, CSS y Javascript",
-            "imagen": "vista1",
+            "name": "BLOG.",
+            "profil": "Ich erstelle einen Blog, um mein Profil, meine Projekte und meine Kontaktinformationen zu präsentieren.",
+            "technologien": "HTML, CSS y Javascript",
+            "bild": "bild1",
             "linkGithub": "https://github.com/chemamp1981/MY_BLOG.git"
         },
         {
-            "nombre": "PÁGINA WEB CON TEMATICA ODONTOLOGICA",
-            "descripcion": "Creación de una página web con html, css y JavaScript con la tematica en servicio Odontologico, el proyecto consta con un menu de inicio, galería, presupuesto y contacto.",
-            "tecnologias": "HTML, CSS y Javascript",
-            "imagen": "vista2",
+            "name": "WEBSEITE ZUM THEMA ZAHNMEDIZIN.",
+            "profil": "Erstellung einer Website mit HTML, CSS und JavaScript zum Thema zahnärztliche Dienstleistungen. Das Projekt umfasst ein Home-Menü, eine Galerie, eine Kostenaufstellung und eine Kontaktseite.",
+            "technologien": "HTML, CSS y Javascript",
+            "bild": "bild2",
             "linkGithub": "https://github.com/chemamp1981/Pag-na_Web_Odontologia_HTML_CSS_JAVASCRIPT.git"
         },
         {
-            "nombre": "PROYECTO PHP CON CONSULTAS CRUD.",
-            "descripcion": "Creación de una página web con html, css, JavaScript, php, Mysql con la tematica en servicio Odontologico. El proyecto esta dividido en tres partes en modo visitante, usuario y administrador. Utilizando consultas a una base de datos MySQL. Las consultas de creación, lectura, actualización y eliminación.",
-            "tecnologias": "HTML, CSS, Javascript, PHP, MySQL",
-            "imagen": "vista3",
+            "name": "PHP-PROJEKT MIT CRUD-ABFRAGEN.",
+            "profil": "Erstellung einer Website mit HTML, CSS, JavaScript, PHP und MySQL mit Schwerpunkt auf zahnärztlichen Dienstleistungen. Das Projekt ist in drei Bereiche unterteilt: Besucher-, Benutzer- und Administratorenansicht. Es nutzt Abfragen an eine MySQL-Datenbank, darunter Erstellungs-, Lese-, Aktualisierungs- und Löschabfragen.",
+            "technologien": "HTML, CSS, Javascript, PHP, MySQL",
+            "bild": "bild3",
             "linkGithub": "https://github.com/chemamp1981/PROYECTO_PHP_CON_CONSULTAS_CRUD.git"
         },
         {
-            "nombre": "PÁGINA WEB ECOMERCE - (En Construcción)",
-            "descripcion": "Creación de una página web con html, css, JavaScript y bootstrap con la tematica Ecomerce para la venta textil infatil y calzado infantil",
-            "tecnologias": "HTML, CSS, Javascript y bootstrap",
-            "imagen": "vista4",
+            "name": "E-COMMERCE-WEBSEITE- (IM AUFBAU).",
+            "profil": "Erstellung einer Website mit HTML, CSS, JavaScript und Bootstrap zum Thema E-Commerce für den Verkauf von Kindertextilien und Kinderschuhen.",
+            "technologien": "HTML, CSS, Javascript y bootstrap",
+            "bild": "bild4",
             "linkGithub": ""
         }
     ],
-    "contacto":[
+    "kontakt":[
         {
-            "etiqueta": "Nombre:",
-            "descripcion": "José María Martínez Parra"
+            "label": "Name:",
+            "profil": "Martínez Parra"
+        },
+         {
+            "label": "Vorname:",
+            "profil": "José María"
         },
         {
-            "etiqueta": "Dirección",
-            "descripcion": "Im Westfeld 5 4055 Basel Stadt Schwizerland"
+            "label": "Adresse:",
+            "profil": "Im Westfeld 5 4055 Basel Stadt"
         },
         {
-            "etiqueta": "Teléfono(Whatsapp):",
-            "descripcion": "+41764072886"
+            "label": "Telefon (Whatsapp):",
+            "profil": "+41764072886"
         },
         {
-            "etiqueta": "Email:",
-            "descripcion": "chemamp1@gmail.com"
+            "label": "Email:",
+            "profil": "chemamp1@gmail.com"
         }
     ]
 }
